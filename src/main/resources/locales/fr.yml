@@ -1,23 +1,19 @@
 ---
 islandfly:
-  fly-outside-alert: "&cTu es hors de ton île, tu ne pourras plus voler dans
-    &e[number]&c secondes."
-  fly-min-level-alert: "&cTu peux seulement activer le vol une fois que le niveau
-    de ton île atteint &e[number]&c!"
-  fly-turning-off-alert: "&c Tu n'es plus autorisé à voler ici. Désactivation
-    du vol dans &e[number]&c secondes."
-  disable-fly: "&cTon mode vol a été désactivé."
-  not-allowed: "&cLe vol n'est pas autorisé ici."
-  reallowed-fly: "&a Ton vol a été réautorisé"
-  enable-fly: "&aTon mode vol a été activé."
-  wrong-world: "&cTu n'es pas dans le bon monde de mode de jeu."
-  outside-protection-range: "&c Tu ne peux pas faire ça en dehors de la zone de protection
-    de ton île"
+  fly-outside-alert: "&c Tu es en dehors de ton île : le vol sera désactivé dans &e[number] &c secondes."
+  fly-min-level-alert: "&c Tu ne peux activer le vol qu'une fois ton île au niveau &e[number]&c !"
+  fly-turning-off-alert: "&c Tu n'as plus le droit de voler ici. Le vol sera désactivé dans &e[number] &c secondes."
+  disable-fly: "&c Ton mode vol a été désactivé."
+  not-allowed: "&c Le vol n'est pas autorisé ici."
+  reallowed-fly: "&a Tu peux de nouveau voler"
+  enable-fly: "&a Ton mode vol a été activé."
+  wrong-world: "&c Tu n'es pas dans un monde de ce mode de jeu"
+  outside-protection-range: "&c Tu ne peux pas faire ça en dehors de la zone protégée de ton île"
   command:
-    description: te permet de voler sur ton île
-    not-allowed-fly: "&c Tu n'es pas autorisé à voler sur cette île"
+    description: "te permet de voler sur ton île"
+    not-allowed-fly: "&c Tu n'as pas le droit de voler sur cette île"
 protection:
   flags:
     ISLAND_FLY_PROTECTION:
-      description: "&a Toggle qui peut voler sur ton île"
-      name: "&a Prévention du vol"
+      description: "&a Choisis qui peut voler sur ton île"
+      name: "&a Vol sur l'île"
